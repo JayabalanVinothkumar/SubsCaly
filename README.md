@@ -1,5 +1,7 @@
 # SubsCaly
 
+Live: https://jayabalanvinothkumar.github.io/SubsCaly/
+
 A subscription calendar you can tear the pages off. Drag the curled corner to rip the month away; the next one is underneath.
 
 - Each subscription is a tile on the day it charges, with paid and failed marks
