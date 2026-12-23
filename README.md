@@ -6,7 +6,7 @@ A subscription calendar you can tear the pages off. Drag the curled corner to ri
 - Rolling total of what is left to pay this month
 - Weekly to two-yearly cycles, free trials, cancellation deadlines
 - EUR, INR, USD, GBP and CHF (non-euro prices carry a rough euro amount)
-- Your own icon per subscription
+- Icons picked from the subscription's name, with a picker, or use your own picture
 - Export to a phone calendar (`.ics`), JSON backup and restore
 - Works offline once opened; add it to the Home Screen from Safari's Share menu
 
@@ -15,3 +15,5 @@ Your subscriptions are stored only in the browser on your device. Nothing is sen
 ## Hosting
 
 Plain static files, no build step. In GitHub: Settings → Pages → Deploy from a branch → `main`, `/ (root)`.
+
+Icons: [Phosphor Icons](https://phosphoricons.com), MIT licence.
